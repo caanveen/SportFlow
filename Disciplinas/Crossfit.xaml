@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:SportFlow.Disciplinas"
+             xmlns:views="clr-namespace:SportFlow.Views"
+             x:Class="SportFlow.Disciplinas.Crossfit"
+             NavigationPage.HasNavigationBar="False"
+             BackgroundColor="White">
+
+    <Grid RowDefinitions="Auto, *">
+        <views:Header Grid.Row="0"/>
+
+        <ScrollView Grid.Row="1">
+            <VerticalStackLayout Padding="20" Spacing="20">
+
+                <Frame CornerRadius="20" Padding="0" IsClippedToBounds="True" HasShadow="True" HeightRequest="200">
+                    <Image Source="crossfit_class.jpg" 
+                           Aspect="AspectFill"
+                           HorizontalOptions="Fill" />
+                </Frame>
+
+                <VerticalStackLayout Spacing="5">
+                    <Label Text="Clase de Crossfit" 
+                           FontSize="28" 
+                           FontAttributes="Bold" 
+                           TextColor="#bd0003" />
+                    <Label Text="Disfruta de una intensa sesión de crossfit que combina fuerza, resistencia y agilidad. Ideal para mejorar la condición física y la coordinación." 
+                           FontSize="16" 
+                           TextColor="#444" />
+                </VerticalStackLayout>
+
+                <Grid ColumnDefinitions="*, *" ColumnSpacing="15">
+                    <Frame Grid.Column="0" BackgroundColor="#FDF2F2" BorderColor="#ffa372" CornerRadius="15" Padding="15">
+                        <VerticalStackLayout Spacing="5" HorizontalOptions="Center">
+                            <Label Text="Instructor" FontSize="12" TextColor="Gray" HorizontalOptions="Center"/>
+                            <Label Text="{Binding InstructorAsignado.Nombre, TargetNullValue='Por definir', FallbackValue='Por definir'}" FontSize="16" FontAttributes="Bold" TextColor="#bd0003" HorizontalOptions="Center"/>
+                        </VerticalStackLayout>
+                    </Frame>
+
+                    <Frame Grid.Column="1" BackgroundColor="#FDF2F2" BorderColor="#ffa372" CornerRadius="15" Padding="15">
+                        <VerticalStackLayout Spacing="5" HorizontalOptions="Center">
+                            <Label Text="Horario" FontSize="12" TextColor="Gray" HorizontalOptions="Center"/>
+                            <Label Text="04:00 PM" FontSize="16" FontAttributes="Bold" TextColor="#bd0003" HorizontalOptions="Center"/>
+                        </VerticalStackLayout>
+                    </Frame>
+                </Grid>
+
+                <BoxView HeightRequest="1" Color="#ffa372" Opacity="0.5" />
+
+                <Label Text="Socios Inscritos" 
+                       FontSize="20" 
+                       FontAttributes="Bold" 
+                       TextColor="#bd0003" />
+
+                <VerticalStackLayout BindableLayout.ItemsSource="{Binding Inscritos}" Spacing="10">
+                    <BindableLayout.ItemTemplate>
+                        <DataTemplate>
+                            <Frame BorderColor="#ffa372" Padding="12" CornerRadius="12" HasShadow="False">
+                                <Grid ColumnDefinitions="40, *">
+                                    <Frame Grid.Column="0" WidthRequest="34" HeightRequest="34" CornerRadius="17" 
+                                           Padding="0" BackgroundColor="#bd0003" BorderColor="Transparent">
+                                        <Label Text="S" TextColor="White" FontSize="14" FontAttributes="Bold" 
+                                               HorizontalOptions="Center" VerticalOptions="Center"/>
+                                    </Frame>
+                                    <VerticalStackLayout Grid.Column="1" VerticalOptions="Center" Margin="10,0">
+                                        <Label Text="{Binding Nombre}" FontAttributes="Bold" FontSize="15"/>
+                                        <Label Text="{Binding NivelMembresia}" FontSize="12" TextColor="#ff6c3e"/>
+                                    </VerticalStackLayout>
+                                </Grid>
+                            </Frame>
+                        </DataTemplate>
+                    </BindableLayout.ItemTemplate>
+                </VerticalStackLayout>
+
+                <Button Text="Regresar"
+                    Clicked="OnVolverClicked"
+                    BackgroundColor="Transparent"
+                    TextColor="#bd0003"
+                    FontAttributes="Bold"/>
+
+            </VerticalStackLayout>
+        </ScrollView>
+    </Grid>
+</ContentPage>

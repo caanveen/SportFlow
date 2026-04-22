@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage 
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:views="clr-namespace:SportFlow.Views"
+    x:Class="SportFlow.Views.Instructores"
+    NavigationPage.HasNavigationBar="False"
+    BackgroundColor="White">
+
+    <Grid RowDefinitions="Auto,*">
+
+        <!-- HEADER CONSISTENTE -->
+        <views:Header Grid.Row="0"/>
+
+        <ScrollView Grid.Row="1">
+
+            <VerticalStackLayout Padding="20" Spacing="18">
+
+                <!-- TÍTULO -->
+                <Label Text="Nuevo Instructor"
+                       FontSize="24"
+                       FontAttributes="Bold"
+                       TextColor="#bd0003"
+                       HorizontalOptions="Center"/>
+
+                <!-- CARD PRINCIPAL -->
+                <Frame CornerRadius="20"
+                       Padding="20"
+                       BackgroundColor="White"
+                       BorderColor="#ffa372"
+                       HasShadow="True">
+
+                    <VerticalStackLayout Spacing="15">
+
+                        <!-- CÉDULA -->
+                        <Entry x:Name="EntryId"
+                               Placeholder="Cédula"
+                               Keyboard="Numeric"
+                               BackgroundColor="#FDF2F2"
+                               TextColor="Black"/>
+
+                        <!-- NOMBRE -->
+                        <Entry x:Name="EntryNombre"
+                               Placeholder="Nombre completo"
+                               BackgroundColor="#FDF2F2"
+                               TextColor="Black"/>
+
+                        <!-- EMAIL -->
+                        <Entry x:Name="EntryEmail"
+                               Placeholder="Correo electrónico"
+                               Keyboard="Email"
+                               BackgroundColor="#FDF2F2"
+                               TextColor="Black"/>
+
+                        <!-- TELÉFONO -->
+                        <Entry x:Name="EntryTelefono"
+                               Placeholder="Teléfono"
+                               Keyboard="Telephone"
+                               BackgroundColor="#FDF2F2"
+                               TextColor="Black"/>
+
+                        <!-- ESPECIALIDAD -->
+                        <Entry x:Name="EntryEspecialidad"
+                               Placeholder="Especialidad"
+                               BackgroundColor="#FDF2F2"
+                               TextColor="Black"/>
+
+                    </VerticalStackLayout>
+                </Frame>
+
+                <!-- CLASES -->
+                <Label Text="Clases que dictará"
+                       FontSize="18"
+                       FontAttributes="Bold"
+                       TextColor="#bd0003"/>
+
+                <Frame CornerRadius="20"
+                       Padding="20"
+                       BackgroundColor="#FDF2F2"
+                       BorderColor="#ffa372">
+
+                    <VerticalStackLayout Spacing="12">
+
+                        <Picker x:Name="PickerClase1"
+                                Title="Selecciona una clase"
+                                BackgroundColor="White"/>
+
+                    </VerticalStackLayout>
+                </Frame>
+
+                <!-- BOTÓN -->
+                <Button Text="Guardar Instructor"
+                        Clicked="OnGuardarInstructorClicked"
+                        BackgroundColor="#7f0000"
+                        TextColor="White"
+                        CornerRadius="15"
+                        HeightRequest="50"
+                        FontAttributes="Bold"/>
+
+                <Button Text="Regresar"
+                        Clicked="OnVolverClicked"
+                        BackgroundColor="Transparent"
+                        TextColor="#bd0003"
+                        FontAttributes="Bold"/>
+
+            </VerticalStackLayout>
+        </ScrollView>
+    </Grid>
+</ContentPage>

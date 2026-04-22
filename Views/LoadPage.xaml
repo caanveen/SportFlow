@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SportFlow.Views.LoadPage"
+             BackgroundColor="White"
+             NavigationPage.HasNavigationBar="False">
+
+    <Grid>
+        <BoxView>
+            <BoxView.Background>
+                <RadialGradientBrush Center="0.5,0.5" Radius="0.8">
+                    <GradientStop Color="#fff5f5" Offset="0.1" />
+                    <GradientStop Color="White" Offset="1.0" />
+                </RadialGradientBrush>
+            </BoxView.Background>
+        </BoxView>
+
+        <VerticalStackLayout VerticalOptions="Center" HorizontalOptions="Center" Spacing="30">
+
+            <Image x:Name="ImgLogo"
+                   Source="logosport.png" 
+                   WidthRequest="200"
+                   HeightRequest="200">
+                <Image.Behaviors>
+                </Image.Behaviors>
+            </Image>
+
+            <VerticalStackLayout Spacing="10" HorizontalOptions="Center">
+                <Label Text="SPORTFLOW"
+                       FontSize="32"
+                       FontAttributes="Bold"
+                       TextColor="#ff0000"
+                       HorizontalTextAlignment="Center"/>
+
+                <Label Text="ENTRENA SIN LÍMITES"
+                       FontSize="14"
+                       CharacterSpacing="2"
+                       TextColor="#7f0000"
+                       HorizontalTextAlignment="Center"/>
+            </VerticalStackLayout>
+
+            <ActivityIndicator IsRunning="True" 
+                               Color="#ff0000" 
+                               WidthRequest="50" 
+                               HeightRequest="50"/>
+
+            <Label Text="Cargando tu entrenamiento..."
+                   FontSize="12"
+                   TextColor="#aaa"
+                   HorizontalTextAlignment="Center"/>
+        </VerticalStackLayout>
+    </Grid>
+</ContentPage>

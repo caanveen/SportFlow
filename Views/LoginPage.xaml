@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SportFlow.Views.LoginPage"
+             Title="LoginPage"
+             BackgroundColor="White"
+             NavigationPage.HasNavigationBar="False">
+
+    <Grid
+    x:Name="mainContainer"
+    Opacity="0"
+    TranslationY="40">
+
+        <ScrollView>
+            <VerticalStackLayout
+            Padding="30,40"
+            Spacing="25">
+
+                <Image
+            Margin="0,20,0,10"
+            Aspect="AspectFit"
+            HeightRequest="140"
+            Source="sportflow2.png"/>
+
+                <Label
+            HorizontalOptions="Center"
+            Text="Iniciar Sesión"
+            FontSize="32"
+            FontAttributes="Bold"
+            TextColor="#7f0000"/>
+
+                <Border Stroke="#ffa372"
+                StrokeThickness="2"
+                StrokeShape="RoundRectangle 15"
+                Padding="15,0"
+                HeightRequest="55">
+
+                    <Entry
+                x:Name="usuarioNew"
+                Placeholder="Usuario"
+                Text="Admin"
+                BackgroundColor="Transparent"
+                TextColor="#7f0000"
+                FontSize="16"/>
+                </Border>
+
+                <Border Stroke="#ffa372"
+                StrokeThickness="2"
+                StrokeShape="RoundRectangle 15"
+                Padding="15,0"
+                HeightRequest="55">
+
+                    <Grid ColumnDefinitions="*,Auto">
+
+                        <Entry
+                        x:Name="claveNew"
+                        Placeholder="Contraseña"
+                        Keyboard="Password"
+                        Text="1234"
+                        IsPassword="True"
+                        BackgroundColor="Transparent"
+                        TextColor="#7f0000"
+                        FontSize="16"/>
+                    </Grid>
+                </Border>
+
+                <Button
+                x:Name="btnLogin"
+                Text="Entrar"
+                BackgroundColor="#ff0000"
+                TextColor="White"
+                CornerRadius="12"
+                HeightRequest="55"
+                Clicked="btnLogin_Clicked"/>
+
+                <Label
+                x:Name="errorLabel"
+                Text=""
+                TextColor="Red"
+                IsVisible="False"
+                HorizontalOptions="Center"/>
+
+            </VerticalStackLayout>
+        </ScrollView>
+
+    </Grid>
+</ContentPage>

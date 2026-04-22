@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentView 
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="SportFlow.Views.Header"
+    HeightRequest="140">
+
+    <Grid RowDefinitions="Auto,Auto"
+          Padding="20,40,20,15">
+        <Grid.Background>
+            <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                <GradientStop Color="#7f0000" Offset="0.0"/>
+                <GradientStop Color="#bd0003" Offset="1.0"/>
+            </LinearGradientBrush>
+        </Grid.Background>
+
+        <Grid Grid.Row="0" ColumnDefinitions="Auto,*,Auto" VerticalOptions="Center">
+
+            <Image
+                Source="sportflow2.png"
+                HeightRequest="40"
+                WidthRequest="40"
+                VerticalOptions="Center"/>
+
+            <VerticalStackLayout Grid.Column="1" Margin="10,0" VerticalOptions="Center">
+                <Label
+                    Text="Bienvenido"
+                    FontSize="13"
+                    TextColor="#ffa372"/>
+
+                <Label
+                    Text="{Binding Nombre}"
+                    FontSize="18"
+                    FontAttributes="Bold"
+                    TextColor="White"
+                    LineBreakMode="TailTruncation"/>
+            </VerticalStackLayout>
+
+            <Border
+                Grid.Column="2"
+                HeightRequest="40"
+                WidthRequest="40"
+                BackgroundColor="#ff0000"
+                StrokeShape="RoundRectangle 20"
+                Padding="0"
+                VerticalOptions="Center">
+
+                <Image
+                    Source="foto1.jpg"
+                    Aspect="AspectFill"/>
+            </Border>
+
+        </Grid>
+
+        <Label
+            Grid.Row="1"
+            Margin="0,10,0,0"
+            Text="Hoy es un buen día para entrenar 💪"
+            FontSize="14"
+            TextColor="White"/>
+
+    </Grid>
+</ContentView>

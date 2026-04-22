@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Creator: CorelDRAW X7 -->
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="215.9mm" height="279.4mm" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+viewBox="0 0 21590 27940"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+ <defs>
+  <style type="text/css">
+   <![CDATA[
+    .fil0 {fill:url(#id0)}
+   ]]>
+  </style>
+  <linearGradient id="id0" gradientUnits="userSpaceOnUse" x1="3649.15" y1="11077.3" x2="15579.7" y2="17645.2">
+   <stop offset="0" style="stop-opacity:1; stop-color:#B73336"/>
+   <stop offset="0.360784" style="stop-opacity:1; stop-color:#ED3237"/>
+   <stop offset="0.541176" style="stop-opacity:1; stop-color:#F26B35"/>
+   <stop offset="1" style="stop-opacity:1; stop-color:#FF8A54"/>
+  </linearGradient>
+ </defs>
+ <g id="Layer_x0020_1">
+  <metadata id="CorelCorpID_0Corel-Layer"/>
+  <path class="fil0" d="M8819 9686l-318 50c-432,94 -960,311 -1306,578 -696,540 -1371,1433 -1371,2346 158,-116 958,-1773 2914,-1773 957,0 1616,581 664,1176 -713,368 -1454,912 -1879,1601 -353,591 -498,838 -498,1513 790,-883 1056,-1060 2107,-1553 604,-283 1099,-391 1557,-452 524,-70 693,-37 1180,-300 216,-117 237,-184 396,-326 379,156 467,197 761,294 407,134 973,296 1707,151 191,-41 373,-92 558,-188 329,-170 782,-517 990,-839 247,-383 688,-1335 410,-2278 -49,582 -670,1384 -1200,1660 -862,449 -1306,291 -2255,-116 -30,-25 -469,-251 -572,-314 -456,-285 -1025,-608 -1523,-817 -918,-384 -1320,-486 -2322,-413zm-879 8465c309,0 463,-32 740,-60 1545,-154 4193,-826 4874,-2333 179,-397 273,-803 -9,-1267 -288,-473 -625,-528 -980,-687 -139,-35 -253,-72 -392,-114 -1981,-239 -2916,-6 -4506,1380 -588,612 -1239,1265 -1769,1897l-431 484c-912,1122 -1628,1810 -3018,2473 941,0 1589,-116 2306,-496 2011,-1067 3014,-2806 4811,-3942 278,-175 906,-350 1291,-351 39,0 407,50 482,74 434,138 325,556 144,880 -341,611 -2785,1705 -3543,2062zm3213 -9000l-274 -60c-198,-40 -238,-40 -423,-149 116,495 1573,1262 2133,1557 364,192 751,286 1161,189 872,-267 914,-2033 -674,-1880 -287,27 -677,183 -961,272 -325,85 -655,138 -962,71z"/>
+ </g>
+</svg>

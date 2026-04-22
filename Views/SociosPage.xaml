@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage 
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:SportFlow.Views"
+    x:Class="SportFlow.Views.SociosPage"
+    NavigationPage.HasNavigationBar="False"
+    BackgroundColor="White">
+
+    <Grid RowDefinitions="Auto,*">
+        <local:Header x:Name="headerView"/>
+
+        <Grid Grid.Row="1" RowDefinitions="Auto,*,Auto" Padding="20">
+
+            <Label Grid.Row="0" 
+                   Text="Gestión de Socios" 
+                   FontSize="26" 
+                   FontAttributes="Bold" 
+                   TextColor="#bd0003" 
+                   HorizontalOptions="Center"
+                   Margin="0,0,0,20"/>
+
+            <CollectionView Grid.Row="1" 
+                x:Name="SociosList"
+                SelectionMode="None">
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <Frame HasShadow="True" 
+                           BorderColor="#ffa372" 
+                           BackgroundColor="White"
+                           Margin="0,8" 
+                           Padding="15" 
+                           CornerRadius="15">
+
+                            <Grid ColumnDefinitions="50, *, Auto, Auto" ColumnSpacing="10">
+
+                                <HorizontalStackLayout Grid.Column="0" Grid.ColumnSpan="2" Spacing="15">
+                                    <HorizontalStackLayout.GestureRecognizers>
+                                        <TapGestureRecognizer Tapped="OnSocioTapped" CommandParameter="{Binding .}"/>
+                                    </HorizontalStackLayout.GestureRecognizers>
+
+                                    <Frame WidthRequest="50" HeightRequest="50" CornerRadius="25" 
+                               Padding="0" BackgroundColor="#bd0003" BorderColor="Transparent"
+                               VerticalOptions="Center">
+                                        <Label Text="S" TextColor="White" FontSize="20" FontAttributes="Bold" 
+                                   HorizontalOptions="Center" VerticalOptions="Center"/>
+                                    </Frame>
+
+                                    <VerticalStackLayout VerticalOptions="Center">
+                                        <Label Text="{Binding Nombre}" FontSize="18" FontAttributes="Bold" TextColor="#1E1E1E"/>
+                                        <HorizontalStackLayout Spacing="5">
+                                            <Label Text="Membresía:" FontSize="13" TextColor="Gray"/>
+                                            <Label Text="{Binding NivelMembresia}" FontSize="13" FontAttributes="Bold" TextColor="#ff6c3e" />
+                                        </HorizontalStackLayout>
+                                    </VerticalStackLayout>
+                                </HorizontalStackLayout>
+
+                                <Button Grid.Column="2"
+                            Text="✎"
+                            TextColor="#ff6c3e" 
+                            BackgroundColor="Transparent"
+                            FontSize="25"
+                            Clicked="OnEditarSocioClicked"
+                            CommandParameter="{Binding .}" />
+
+                                <Button Grid.Column="3"
+                            Text="🗑"
+                            TextColor="#bd0003"
+                            BackgroundColor="Transparent"
+                            FontSize="25"
+                            Clicked="OnEliminarSocioClicked"
+                            CommandParameter="{Binding .}" />
+                            </Grid>
+                        </Frame>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+
+            <Button Grid.Row="2" 
+                    Text="+ Añadir Nuevo Socio" 
+                    Clicked="OnAddSocioClicked" 
+                    Margin="0,15,0,0"
+                    BackgroundColor="#bd0003"
+                    TextColor="White"
+                    FontAttributes="Bold"
+                    FontSize="16"
+                    CornerRadius="15" 
+                    HeightRequest="55"/>
+        </Grid>
+    </Grid>
+</ContentPage>

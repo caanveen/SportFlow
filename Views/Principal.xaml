@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<TabbedPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:android="clr-namespace:Microsoft.Maui.Controls.PlatformConfiguration.AndroidSpecific;assembly=Microsoft.Maui.Controls"
+             xmlns:local="clr-namespace:SportFlow.Clases"
+             android:TabbedPage.ToolbarPlacement="Bottom"
+             android:TabbedPage.IsSwipePagingEnabled="True"
+             xmlns:views="clr-namespace:SportFlow.Views"
+             x:Class="SportFlow.Views.Principal"
+             NavigationPage.HasNavigationBar="False"
+             BarTextColor="Red"
+             SelectedTabColor="#bd0003"
+             UnselectedTabColor="#7f0000"
+             BarBackgroundColor="White">
+
+    <TabbedPage.ToolbarItems>
+        <ToolbarItem Text="{Binding Nombre}" />
+    </TabbedPage.ToolbarItems>
+
+    <NavigationPage Title="Perfil" IconImageSource="miniatura1.png">
+            <x:Arguments>
+                <views:PerfilPage />
+            </x:Arguments>
+        </NavigationPage>
+
+        <NavigationPage Title="Instructores" IconImageSource="miniatura4.png">
+            <x:Arguments>
+                <views:InstructoresPage />
+            </x:Arguments>
+        </NavigationPage>
+
+        <NavigationPage Title="Socios" IconImageSource="miniatura2.png">
+            <x:Arguments>
+                <views:SociosPage />
+            </x:Arguments>
+        </NavigationPage>
+
+        <NavigationPage Title="Clases" IconImageSource="miniatura3.png">
+            <x:Arguments>
+                <views:ClasesPage />
+            </x:Arguments>
+        </NavigationPage>
+
+</TabbedPage>

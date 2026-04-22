@@ -1,0 +1,117 @@
+<ContentPage 
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="SportFlow.Views.DetalleInstructorPage"
+    NavigationPage.HasNavigationBar="False"
+    BackgroundColor="White">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="25" Spacing="20">
+
+            <!-- TITULO -->
+            <Label Text="Perfil del Instructor"
+                   FontSize="26"
+                   FontAttributes="Bold"
+                   TextColor="#bd0003"
+                   HorizontalOptions="Center"/>
+
+            <!-- CARD INFO -->
+            <Frame BackgroundColor="White"
+                   BorderColor="#ffa372"
+                   CornerRadius="20"
+                   Padding="20"
+                   HasShadow="True">
+
+                <VerticalStackLayout Spacing="12">
+
+                    <Label Text="{Binding Nombre}"
+                           FontSize="22"
+                           FontAttributes="Bold"
+                           HorizontalOptions="Center"
+                           TextColor="#1E1E1E"/>
+
+                    <BoxView HeightRequest="1" Color="#ffa372" Opacity="0.5"/>
+
+                    <HorizontalStackLayout Spacing="10">
+                        <Label Text="🆔" TextColor="#bd0003"/>
+                        <Label Text="{Binding Id}" TextColor="#555"/>
+                    </HorizontalStackLayout>
+
+                    <HorizontalStackLayout Spacing="10">
+                        <Label Text="✉" TextColor="#bd0003"/>
+                        <Label Text="{Binding Email}" TextColor="#555"/>
+                    </HorizontalStackLayout>
+
+                    <HorizontalStackLayout Spacing="10">
+                        <Label Text="📞" TextColor="#bd0003"/>
+                        <Label Text="{Binding Telefono}" TextColor="#555"/>
+                    </HorizontalStackLayout>
+
+                    <HorizontalStackLayout Spacing="10">
+                        <Label Text="🏋" TextColor="#bd0003"/>
+                        <Label Text="{Binding Especialidad}" TextColor="#ff6c3e"/>
+                    </HorizontalStackLayout>
+
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- CLASES -->
+            <Label Text="Clases que dicta"
+                   FontSize="20"
+                   FontAttributes="Bold"
+                   TextColor="#bd0003"/>
+
+            <Frame BackgroundColor="#FDF2F2"
+                   BorderColor="Transparent"
+                   CornerRadius="15"
+                   Padding="15">
+
+                <VerticalStackLayout 
+                    BindableLayout.ItemsSource="{Binding ClasesAsignadas}"
+                    Spacing="10">
+
+                    <BindableLayout.ItemTemplate>
+                        <DataTemplate>
+                            <HorizontalStackLayout Spacing="12">
+                                <Label Text="✔" 
+                                       TextColor="#bd0003" 
+                                       FontAttributes="Bold"/>
+                                <Label Text="{Binding .}" 
+                                       FontSize="16" 
+                                       TextColor="#333"
+                                       FontAttributes="Italic"/>
+                            </HorizontalStackLayout>
+                        </DataTemplate>
+                    </BindableLayout.ItemTemplate>
+
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- BOTONES -->
+            <VerticalStackLayout Spacing="10">
+
+                <Button Text="Editar Instructor"
+                        Clicked="OnEditarClicked"
+                        BackgroundColor="#ff6c3e"
+                        TextColor="White"
+                        CornerRadius="15"
+                        FontAttributes="Bold"/>
+
+                <Button Text="Eliminar Instructor"
+                        Clicked="OnEliminarClicked"
+                        BackgroundColor="#bd0003"
+                        TextColor="White"
+                        CornerRadius="15"
+                        FontAttributes="Bold"/>
+
+                <Button Text="Regresar"
+                        Clicked="OnVolverClicked"
+                        BackgroundColor="Transparent"
+                        TextColor="#bd0003"
+                        FontAttributes="Bold"/>
+
+            </VerticalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

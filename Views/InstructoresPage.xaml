@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage 
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:views="clr-namespace:SportFlow.Views"
+    x:Class="SportFlow.Views.InstructoresPage"
+    NavigationPage.HasNavigationBar="False"
+    BackgroundColor="White">
+
+    <Grid RowDefinitions="Auto,*,Auto">
+
+        <!-- HEADER -->
+        <views:Header Grid.Row="0"/>
+
+        <!-- LISTA -->
+        <CollectionView Grid.Row="1"
+                        x:Name="ListaInstructores"
+                        ItemsSource="{Binding ListaInstructores}">
+
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                        <Frame CornerRadius="20"
+                        Padding="15"
+                        Margin="20,10"
+                        BackgroundColor="#FDF2F2"
+                        BorderColor="#ffa372">
+
+                        <Frame.GestureRecognizers>
+                            <TapGestureRecognizer 
+                            Tapped="OnInstructorTapped"
+                            CommandParameter="{Binding .}"/>    
+                        </Frame.GestureRecognizers>
+
+                        <VerticalStackLayout>
+                            <Label Text="{Binding Nombre}" 
+                               FontSize="18" 
+                               FontAttributes="Bold"
+                               TextColor="#bd0003"/>
+
+                            <Label Text="{Binding Especialidad}" 
+                               FontSize="14" 
+                               TextColor="#555"/>
+
+                            <Label Text="{Binding Telefono}" 
+                               FontSize="13" 
+                               TextColor="Gray"/>
+                        </VerticalStackLayout>
+
+                    </Frame>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+        <!-- BOTÓN CREAR -->
+        <Button Grid.Row="2"
+                Text="+ Crear Instructor"
+                Clicked="OnCrearInstructorClicked"
+                BackgroundColor="#bd0003"
+                FontSize="16"
+                FontAttributes="Bold"
+                TextColor="White"
+                CornerRadius="15"
+                Margin="20"
+                HeightRequest="55"/>
+        
+    </Grid>
+</ContentPage>

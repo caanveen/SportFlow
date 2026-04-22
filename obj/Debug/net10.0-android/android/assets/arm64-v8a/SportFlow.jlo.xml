@@ -1,0 +1,15 @@
+<api>
+  <jcw-types>
+    <type name="MainActivity" package="crc64470fca36d3a27463" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6488302ad6e9e4df1a.MauiAppCompatActivity" partial_assembly_qualified_name="SportFlow.MainActivity, SportFlow">
+      <constructors>
+        <constructor name="MainActivity" method="n_.ctor:()V:" jni_signature="()V" managed_parameters="" retval="void" is_dynamically_registered="True" />
+        <constructor name="MainActivity" method="n_.ctor:(I)V:" jni_signature="(I)V" managed_parameters="System.Int32, System.Private.CoreLib" params="int p0" retval="void" is_dynamically_registered="True" super_call="p0" activate_call="p0" />
+      </constructors>
+    </type>
+    <type name="MainApplication" package="crc64470fca36d3a27463" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6488302ad6e9e4df1a.MauiApplication" is_application="True" partial_assembly_qualified_name="SportFlow.MainApplication, SportFlow" application_constructor="MainApplication" />
+  </jcw-types>
+  <acw-types partial-assembly-name="SportFlow" module-name="SportFlow.dll">
+    <type assembly-qualified-name="SportFlow.MainActivity, SportFlow, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="sportflow.MainActivity" java-key="crc64470fca36d3a27463.MainActivity" managed-key="SportFlow.MainActivity" partial-assembly-qualified-name="SportFlow.MainActivity, SportFlow" />
+    <type assembly-qualified-name="SportFlow.MainApplication, SportFlow, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="sportflow.MainApplication" java-key="crc64470fca36d3a27463.MainApplication" managed-key="SportFlow.MainApplication" partial-assembly-qualified-name="SportFlow.MainApplication, SportFlow" />
+  </acw-types>
+</api>
